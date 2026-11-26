@@ -18,7 +18,9 @@ export default function SignInForm() {
         <label className="flex items-center gap-2"><input type="checkbox" /> Remember me</label>
         <button type="button" className="text-yellow-400">Forgot password?</button>
       </div>
-      <Button type="button">Sign In</Button>
+      <button type="button" onClick={onSwitchForm}>
+        Sign Up
+        </button>
       <AuthDivider />
       <SocialLogin />
       <p className="text-center text-[13px] text-auth-slate">
