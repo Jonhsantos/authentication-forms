@@ -1,16 +1,14 @@
-import Input from '../components/ui/Input.jsx';
+import SignInForm from '../components/auth/SignInForm.jsx';
+import SignUpForm from '../components/auth/SignUpForm.jsx';
+
+const CURRENT_VIEW = 'signup';
 
 export default function AuthPage() {
+  const isSignUp = CURRENT_VIEW === 'signup';
+
   return (
     <main>
-      <h1>Authentication UI</h1>
-      <Input
-        id="example-email"
-        label="Email Address"
-        name="email"
-        type="email"
-        placeholder="you@example.com"
-      />
+      {isSignUp ? <SignUpForm /> : <SignInForm />}
     </main>
   );
 }
